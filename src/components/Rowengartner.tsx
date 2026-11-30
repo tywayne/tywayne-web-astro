@@ -20,7 +20,7 @@ function getRandomItem(set: Set<string>) {
   return items[Math.floor(Math.random() * items.length)];
 }
 
-export default function Rowengartner() {
+const Rowengartner = () => {
   const [lastName, setLastName] = useState(() => {
     return `${getRandomItem(Parts[0])}${getRandomItem(Parts[1])}`;
   });
@@ -49,3 +49,5 @@ export default function Rowengartner() {
     </article>
   );
 }
+
+export { Rowengartner };
