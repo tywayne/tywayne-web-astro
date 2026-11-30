@@ -8,7 +8,7 @@ link: https://github.com/tywayne/delete-tweets
 twitter_card: summary
 ---
 
-Elon came in a f*cked up Twitter, and I no longer spend time there and deleted my entire account years ago. 
+Elon came in a f*cked up Twitter, and I no longer spend time there and deleted my entire account years ago.
 
 But at one point, I had been a prolific Twitter user, having an active account since 2007. It always felt like the social media platform that I resonated with the most. Facebook is trash, Instagram is okay but I'm never going to do reels, and LinkedIn is...well LinkedIn.
 

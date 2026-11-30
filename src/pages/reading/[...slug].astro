@@ -27,7 +27,11 @@ const description = `List of books I read in ${post.data.title}, in chronologica
     </p>
 
     <div class="progress">
-      <progress id="progress" class="inline" value={post.data.book_count} max={post.data.goal}
+      <progress
+        id="progress"
+        class="inline"
+        value={post.data.book_count}
+        max={post.data.goal}
       ></progress>
       <label for="progress">
         Completed {post.data.book_count} out of {post.data.goal} book goal.
@@ -35,15 +39,16 @@ const description = `List of books I read in ${post.data.title}, in chronologica
     </div>
 
     <div class="max-w-[34em]">
-      <div
-        class="prose prose-ul:list-none prose-ul:p-0 prose-li:p-0 prose-li:leading-normal prose-li:mb-8 prose-ul:mt-8"
-      >
+      <div class="prose prose-ul:list-none prose-ul:p-0 prose-li:p-0 prose-li:leading-normal prose-li:mb-8 prose-ul:mt-8">
         <Content />
       </div>
     </div>
   </article>
 
   <aside>
-    <a href="/reading" class="inline-block mt-32"> &larr; reading list </a>
+    <a href="/reading" class="inline-block mt-32">
+      {" "}
+      &larr; reading list{" "}
+    </a>
   </aside>
 </BaseLayout>

@@ -48,6 +48,6 @@ const Rowengartner = () => {
       </div>
     </article>
   );
-}
+};
 
 export { Rowengartner };

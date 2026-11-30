@@ -20,13 +20,11 @@ const description = post.data.excerpt || "";
 
 <BaseLayout title={title} description={description}>
   <article>
-    <h1 class="text-2xl md:text-3xl font-bold mb-6 leading-none">
-      {post.data.title}
-    </h1>
+    <h1 class="text-2xl md:text-3xl font-bold mb-6 leading-none">{post.data.title}</h1>
 
-    <a href={post.data.link} class={twMerge(post.data.archived && "line-through")}
-      >&Dagger; View on Github</a
-    >
+    <a href={post.data.link} class={twMerge(post.data.archived && "line-through")}>
+      &Dagger; View on Github
+    </a>
 
     <hr />
 
@@ -36,6 +34,9 @@ const description = post.data.excerpt || "";
   </article>
 
   <aside>
-    <a href="/code" class="inline-block mt-32"> &larr; code </a>
+    <a href="/code" class="inline-block mt-32">
+      {" "}
+      &larr; code{" "}
+    </a>
   </aside>
 </BaseLayout>

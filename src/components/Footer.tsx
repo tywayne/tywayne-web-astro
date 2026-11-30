@@ -165,6 +165,6 @@ const Footer = () => {
       </ul>
     </footer>
   );
-}
+};
 
 export { Footer };

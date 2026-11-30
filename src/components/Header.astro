@@ -40,22 +40,20 @@ const isSelected = (url: string) => {
         {"//"}
       </a>
     </li>
-    {
-      mainNavLinks.map((link) => (
-        <li class="mt-6 last:mr-0 p-0">
-          <a
-            href={link.url}
-            class={twMerge(
-              "inline-block p-2 no-underline shadow-none text-foreground text-sm md:text-base font-normal transition-colors duration-200",
-              "hover:opacity-100 hover:shadow-[0_2px_0_0_var(--color-foreground)]",
-              "focus-visible:outline-dotted focus-visible:outline-1 focus-visible:outline-foreground",
-              isSelected(link.url) && "shadow-[0_2px_0_0_var(--color-foreground)] font-bold",
-            )}
-          >
-            {link.label}
-          </a>
-        </li>
-      ))
-    }
+    {mainNavLinks.map((link) => (
+      <li class="mt-6 last:mr-0 p-0">
+        <a
+          href={link.url}
+          class={twMerge(
+            "inline-block p-2 no-underline shadow-none text-foreground text-sm md:text-base font-normal transition-colors duration-200",
+            "hover:opacity-100 hover:shadow-[0_2px_0_0_var(--color-foreground)]",
+            "focus-visible:outline-dotted focus-visible:outline-1 focus-visible:outline-foreground",
+            isSelected(link.url) && "shadow-[0_2px_0_0_var(--color-foreground)] font-bold",
+          )}
+        >
+          {link.label}
+        </a>
+      </li>
+    ))}
   </ul>
 </nav>

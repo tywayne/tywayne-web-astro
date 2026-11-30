@@ -1,14 +1,15 @@
 {
   "name": "tywayne-web-astro",
-  "type": "module",
   "version": "0.0.1",
+  "type": "module",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
     "prepare": "husky",
-    "prettier": "prettier --write \"**/*.{astro,js,ts,jsx,tsx,json,css,md}\""
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
   },
   "dependencies": {
     "@astrojs/react": "^4.4.2",
@@ -26,13 +27,14 @@
     "tailwindcss": "^4.1.18"
   },
   "devDependencies": {
+    "@astrojs/compiler-rs": "^0.5.3",
     "@tailwindcss/typography": "^0.5.19",
     "husky": "^9.1.7",
     "lint-staged": "^16.2.7",
-    "prettier": "^3.7.4",
+    "oxfmt": "^0.81.0",
     "prettier-plugin-astro": "^0.14.1"
   },
   "lint-staged": {
-    "**/*": "prettier --write --ignore-unknown"
+    "**/*": "oxfmt"
   }
 }
