@@ -24,11 +24,11 @@ const description = `Photography - ${post.data.title}`;
     {post.data.excerpt && (
       <p class="leading-snug mb-4">
         {post.data.excerpt.split(",").map((item, index) => {
-          if (index === 0) {
+          if (index !== 0) {
             return (
               <>
-                {item}
                 <br />
+                {item}
               </>
             );
           } else {

@@ -48,11 +48,11 @@ const { posts, isStandalonePage = false } = Astro.props;
       {post.data.excerpt && (
         <p class="mt-1 mb-0 text-sm leading-snug">
           {post.data.excerpt.split(",").map((item, index) => {
-            if (index === 0) {
+            if (index !== 0) {
               return (
                 <>
-                  {item}
                   <br />
+                  {item}
                 </>
               );
             } else {
