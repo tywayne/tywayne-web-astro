@@ -16,7 +16,7 @@ function Icon({ svg, className = "" }: { svg: string; className?: string }) {
   return <span className={className} dangerouslySetInnerHTML={{ __html: svg }} />;
 }
 
-export default function Footer() {
+const Footer = () => {
   const darkModePref = useRef<MediaQueryList | null>(null);
   const [darkModeEnabled, setDarkModeEnabled] = useState(false);
   const [mounted, setMounted] = useState(false);
@@ -88,7 +88,7 @@ export default function Footer() {
 
   return (
     <footer className="flex justify-between items-center flex-wrap pt-8 pb-16 px-[5%]">
-      <div className="order-2 text-center md:order-1 md:text-left">
+      <div className="order-2 text-center md:order-1 md:text-left w-full md:w-auto">
         <p className="m-0 mb-8 px-12 md:px-0 leading-tight">
           &copy; {format(Date.now(), "y")} &mdash; Ty Carlson
         </p>
@@ -101,7 +101,7 @@ export default function Footer() {
           </button>
         </p>
       </div>
-      <ul className="m-0 mb-12 md:mb-0 p-0 list-none text-center order-1 md:order-2">
+      <ul className="m-0 mb-12 md:mb-0 p-0 list-none text-center order-1 md:order-2 w-full md:w-auto">
         <li className="inline-block mr-8 mb-6 leading-normal last:mr-0">
           <a
             href="https://instagram.com/tywayne"
@@ -166,3 +166,5 @@ export default function Footer() {
     </footer>
   );
 }
+
+export default Footer;
